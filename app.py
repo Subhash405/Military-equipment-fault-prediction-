@@ -12,7 +12,7 @@ st.set_page_config(
     layout="centered"
 )
 
-st.title("⚙️ Military Equipment Fault Prediction")
+st.title("Industrial Equipment Fault Prediction")
 
 st.write(
     "Machine Learning Based Predictive Maintenance Demo"
